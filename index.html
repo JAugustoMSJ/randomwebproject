@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" type="text/css" href="style.css"/>
+    <link rel="stylesheet" type="text/css" href="style-animation.css"/>
+    <link rel="stylesheet" type="text/css" href="style-table.css"/>
+    <script type="text/javascript" src="index.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <label>
+        <input type="checkbox" class="ckbox-menu">
+        <div class="toggle">
+            <span class="top_line common"></span>
+            <span class="middle_line common"></span>
+            <span class="bottom_line common"></span>
+        </div>
+
+    <div class="slide">
+        <h1>PROFILE</h1>
+        <ul>
+            <li><a href="#"><i class="fa-solid fa-house"></i>Submenu 1</a></li>
+            <li><a href="#"><i class="fa-solid fa-poo"></i>Submenu 2</a></li>
+            <li><a href="#"><i class="fas fa-comments"></i>Submenu 3</a></li>
+            <li><a href="#"><i class="fa-solid fa-pen-to-square"></i>Submenu 4</a></li>
+            <li><a href="#"><i class="fa-solid fa-eraser"></i>Submenu 5</a></li>
+            <br><br><br><br><br><br><br><br><br><br><br><br>
+            <li><a href="#"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sing out</a></li>
+        </ul>
+    </div>
+
+    <div class="text-slide-animation">Sistema em desenvolvimento</div>
+
+    <div class="div-cad">
+        <form name="fStudant">
+            <input type="text" placeholder="Student name" name="txtStudant"/>
+            <input type="text" placeholder="Title" name="txtTitle"/>
+            <input type="text" placeholder="Description" name="txtDescription"/>
+            <input type="button" value="CONFIRM" onclick="setStudant(txtStudant.value, txtTitle.value, txtDescription.value)"/>
+        </form>
+    </div>
+
+    <div class="div-profile">
+            <table id="tb-profile">
+                <thead>
+                    <tr>
+                        <td>STUDENT</td><td>TITLE</td><td>DESCRIPTION</td>
+                    </tr>
+                </thead>
+            </table>
+    </div>
+</body>
+</html>

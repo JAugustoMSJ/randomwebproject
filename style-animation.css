@@ -1,0 +1,42 @@
+
+.text-slide-animation {
+    background-color: bisque;
+    border: medium outset aliceblue;
+    border-radius: 10px;
+    color:#2A7B9B;
+    font-size: 40px;
+    text-align: center;
+    font-weight: 800px;
+    margin-top: 20px;
+    margin-left: 180px;
+    /* border-radius: 50%; */
+    height: 10vh;
+    width: 700px;
+   
+  /*
+    animations declared later in the cascade will override the
+    properties of previously declared animations
+  */
+  /* bounce 'overwrites' the transform set by rise, hence the sun only moves horizontally */
+  animation:
+    4s linear 0s infinite alternate rise,
+    4s linear 0s infinite alternate bounce;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(110vh);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  from {
+    transform: translateX(0vw);
+  }
+  to {
+    transform: translateX(40vw);
+  }
+}

@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins';
+    box-sizing: border-box;
+}
+body{
+    background: #2A7B9B;
+    background: linear-gradient(
+    90deg, rgba(42, 123, 155, 1) 0%, 
+    rgba(86, 196, 182, 1) 0%, 
+    rgba(87, 198, 180, 1) 2%, 
+    rgba(89, 203, 175, 1) 8%, 
+    rgba(99, 224, 151, 1) 33%);
+}
+.slide{
+    background-color: #56C4B6;
+    border: medium outset aliceblue;
+    border-radius: 20px;
+    width: 180px;
+    height: 100%;
+    position: absolute;
+    transition: 0.5s ease;
+    transform: translateX(-180px);
+}
+h1{
+    padding: 10px;
+    color:#2A7B9B;
+    font-size: 30px;
+}
+ul li{
+    list-style: none;
+}
+ul li a{
+    color: antiquewhite;
+    font-weight: 500;
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+    transition: 0.5s ease-in-out;
+}
+ul li a i{
+   width: 50px;
+   text-align: center;
+}
+.ckbox-menu{
+    display: none;
+    visibility: hidden;
+    -webkit-appearance: none;
+}
+input{
+    color: #416E1F;
+    font-size: 20px;
+    font-weight: 500;
+    font-weight: 200px;
+    margin: 5px;
+    padding: 5px;
+    height: 40px;
+    width: 97%;
+    border-radius: 5px;
+}
+.toggle{
+    position: absolute;
+    height: 30px;
+    width: 30px;
+    top: 20px;
+    left: 15px;
+    z-index: 1;
+    cursor: pointer;
+    border-radius: 2px;
+    background-color: #416E1F;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.toggle .common{
+    position: absolute;
+    height: 2px;
+    width: 20px;
+    background-color: white;
+    border-radius: 50px;
+    transition: 0.3s ease;
+}
+.toggle .top_line{
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.toggle .middle_line{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.toggle .bottom_line{
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+input:checked ~ .toggle .top_line{
+    left: 2px;
+    top: 14px;
+    width: 25px;
+    transform: rotate(45deg);
+}
+input:checked ~ .toggle .bottom_line{
+    left: 2px;
+    top:14px;
+    width: 25px;
+    transform: rotate(-45deg);
+}
+input:checked ~ .toggle .middle_line{
+    opacity: 0;
+    transform: translateX(20px);
+}
+input:checked ~ .slide{
+    transform: translateX(0);
+}
